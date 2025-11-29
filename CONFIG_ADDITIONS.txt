@@ -1,0 +1,19 @@
+
+# ============================================================================
+# CONFIGURATION ADDITIONS FOR NEW PLUGINS
+# ============================================================================
+# Add these to your config/config.py file:
+
+# 1. Groq AI API Key for chatbot plugin (OPTIONAL)
+# ============================================================================
+# Get free API key from: https://console.groq.com/keys
+# If not set, chatbot will use fallback simple responses
+# ============================================================================
+import os
+
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+
+# ============================================================================
+# NOTE: antigcast plugin now uses Zohun's built-in database
+# No MongoDB setup required! All data stored in Zohun dB.
+# ============================================================================

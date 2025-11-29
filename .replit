@@ -1,0 +1,55 @@
+modules = ["python-3.10"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+packages = ["ffmpeg-full", "unzip", "ffmpeg"]
+
+[userenv]
+
+[userenv.shared]
+API_ID = "38360484"
+API_HASH = "5ae53459232543da99a52c2615062811"
+BOT_TOKEN = "7787478650:AAEMbfgRWz0ZOxRxYaJ6WlSnADlBfg9L01M"
+BOT_ID = "7787478650"
+BOT_NAME = "ZOHUN UBOT"
+DB_NAME = "zohunbot"
+OWNER_ID = "1301819689"
+SUDO_OWNERS = "1301819689"
+DEVS = "1301819689"
+FAKE_DEVS = "1301819689"
+AKSES_DEPLOY = "1301819689"
+LOG_SELLER = "-1003232261583"
+LOG_BACKUP = "-1003232261583"
+SPOTIFY_CLIENT_ID = "e09ff7a19b204b62b6048a73bd605fe6"
+SPOTIFY_CLIENT_SECRET = "ab5f18169cf640e497f44f77abf5d7e0"
+MAX_BOT = "100"
+URL_LOGO = "https://graph.org/file/dd4c1ed5337fa11ed4a6b-d7631beb2103464519.jpg"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Telegram Userbot"
+
+[[workflows.workflow]]
+name = "Telegram Userbot"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python -m Zohun"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[ports]]
+localPort = 7860
+externalPort = 80
